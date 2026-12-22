@@ -1,4 +1,4 @@
-# Hi, I'm Solomon Kebede 👋
+# Hi, I'm Solomon Mehabew 👋
 
 ### Computer Science Student | Python Developer
 
