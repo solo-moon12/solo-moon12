@@ -1,14 +1,14 @@
 # Hi, I'm Solomon Mehabew 👋
 
-### Computer Science Student | Python Developer
+### Software Engineering Student | Python Developer
 
-I'm a Computer Science student interested in software development, backend engineering, and machine learning. I enjoy building practical projects, learning new technologies, and improving my problem-solving skills.
+I'm a Software Engineering student interested in software development, backend engineering, and machine learning. I enjoy building practical projects, learning new technologies, and improving my problem-solving skills.
 
 ---
 
 ### 🚀 About Me
 
-- 🎓 Computer Science student.
+- 🎓 Software Engineering student at AASTU.
 - 🐍 Interested in Python development and backend engineering.
 - 🌱 Currently learning Django, machine learning, Java, and data structures & algorithms.
 - 💻 Building practical projects to strengthen my programming skills.
