@@ -19,6 +19,7 @@ I'm a Software Engineering student interested in software development, backend e
 **Languages**
 - Python
 - Java
+- C++
 - HTML
 - CSS
 - JavaScript
@@ -28,7 +29,6 @@ I'm a Software Engineering student interested in software development, backend e
 - Git & GitHub
 - VS Code
 - Jupyter Notebook
-- Anaconda
 
 **Currently Exploring**
 - Machine Learning
