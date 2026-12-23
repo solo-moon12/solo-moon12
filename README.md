@@ -41,6 +41,14 @@ I'm a Computer Science student interested in software development, backend engin
 
 A Django-based cafe management system designed to manage cafe operations, including users, menus, orders, payments, inventory, and reports.
 
+**Student Management System**
+
+A Django-based student management system designed to manage student records, including student registration, personal information, department assignments, grade tracking, and student record filtering.
+
+**Music Recommendation System**
+
+A Python-based machine learning project that uses a Decision Tree Classification algorithm to predict music genres based on user information, including age and gender.
+
 **Campus Facility Booking System**
 
 Contributed to the development of a campus facility booking system, including frontend styling and CSS improvements.
